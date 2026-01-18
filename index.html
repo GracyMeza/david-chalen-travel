@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Chalen Travel</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fffdf7;
+            color: #333;
+        }
+
+        header {
+            background-color: #FFD447;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        header p, header h3 {
+            font-size: 18px;
+            margin-top: 8px;
+        }
+
+        nav {
+            background: #ffcc33;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 25px;
+            line-height: 1.7;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        /* SOY DAVID */
+        .soy-david-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .soy-david-container img {
+            width: 420px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        .soy-david-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        /* SERVICIOS */
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            padding: 20px;
+            border-radius: 12px;
+            background-color: #fff;
+            box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* RESEÑAS */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .review-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgb(0 0 0 / 0.15);
+        }
+
+        .review-user {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .review-user img {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .stars {
+            color: #ffcc00;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #FFD447;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-weight: bold;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            background: #ffcc00;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ffdb4d;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Viaja a tu aire</h1>
+    <p>Lo planeamos por ti</p>
+    <h3>@davidchalen.travel</h3>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="itinerario.html">Itinerario</a>
+</nav>
+
+<section class="section">
+    <h2 class="center">Soy David</h2>
+
+    <div class="soy-david-container">
+        <div class="soy-david-text">
+            <p>Siempre quise conocer New York, era mi sueño de chiquito, no anhelaba otro lugar, ahora conozco más de 44 países y 202 ciudades por el mundo en 4 continentes.</p>
+
+            <p>Me siento muy afortunado de conocer un poco del mundo, de conocer culturas, de probar nuevas comidas y sobre todo personas.</p>
+
+            <p>Desde hace algún tiempo me preguntaba cómo ayudar a otras personas a que también lo hagan, así que nació la idea de <b>@DavidChalen.travel</b></p>
+
+            <p>Organizo, planifico y te asesoro cómo viajar por tu propia cuenta, te cuento más abajo cómo te puedo ayudar.</p>
+        </div>
+
+        <!-- IMAGEN QUE AHORA SÍ CARGA -->
+        <img src="https://images.pexels.com/photos/386009/pexels-photo-386009.jpeg" alt="viajes">
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="center">Mis servicios</h2>
+
+    <div class="servicios">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?auto=format&fit=crop&w=900&q=80">
+            <h3>Reservas de vuelo</h3>
+            <p>Busco, comparo y compro las mejores opciones para tu vuelo.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=900&q=80">
+            <h3>Tours & Activities</h3>
+            <p>Reservo y busco actividades y experiencias únicas al mejor precio.</p>
+        </div>
+
+        <div class="card">
+            <!-- IMAGEN DE VISAS QUE AHORA SÍ FUNCIONA -->
+            <img src="https://images.pexels.com/photos/292037/pexels-photo-292037.jpeg" alt="visas">
+            <h3>Visados</h3>
+            <p>Te acompaño en todo el proceso de aplicación de visados.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&w=900&q=80">
+            <h3>Hotel Bookings</h3>
+            <p>Encuentro las mejores opciones para tu estadía.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="center">Reseñas</h2>
+
+    <div class="reviews-grid">
+
+        <div class="review-card">
+            <div class="review-user">
+                <img src="https://randomuser.me/api/portraits/women/47.jpg">
+                <div><b>María G.</b><br><span class="stars">★★★★★</span></div>
+            </div>
+            <p>David es un excelente organizador. Me ayudó con mis viajes a Roma y Grecia. Súper recomendado.</p>
+        </div>
+
+        <div class="review-card">
+            <div class="review-user">
+                <img src="https://randomuser.me/api/portraits/men/52.jpg">
+                <div><b>Julián R.</b><br><span class="stars">★★★★★</span></div>
+            </div>
+            <p>Nos acompañó como guía por París, Roma y Venecia. Muy amable, detallista y excelente fotógrafo.</p>
+        </div>
+
+        <div class="review-card">
+            <div class="review-user">
+                <img src="https://randomuser.me/api/portraits/women/61.jpg">
+                <div><b>Laura S.</b><br><span class="stars">★★★★★</span></div>
+            </div>
+            <p>Viajé a Grecia por primera vez y David organizó todo perfecto. Ahorré muchísimo y disfruté cada día.</p>
+        </div>
+
+    </div>
+
+    <div class="center">
+        <a href="itinerario.html">
+            <button>Ver itinerario</button>
+        </a>
+    </div>
+</section>
+
+<footer>
+    David Chalen Travel © 2026
+</footer>
+</body>
+</html>
